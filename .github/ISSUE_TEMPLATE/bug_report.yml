@@ -1,0 +1,32 @@
+name: バグ報告 (Bug Report)
+description: 不具合や予期しない挙動を報告します
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご報告ありがとうございます。公開 Issue には個人情報や認証情報（APIキー・トークン等）を含めないようご注意ください。
+        セキュリティ上の脆弱性については、公開 Issue ではなく各リポジトリの **Security** タブ（Private vulnerability reporting）からご報告ください。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 発生している事象
+      description: 何が起きているか、期待する動作と実際の動作を簡潔に記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 再現手順・最小コード
+      description: 再現に必要なコード例、入力座標やオプション、エラーメッセージ等を記載してください。
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: 実行環境
+      description: 例) Node.js 22.14.0 / Chrome 131 / gsi-dem-ts v0.1.0
+      placeholder: "Node.js / ブラウザ / パッケージバージョン"
+    validations:
+      required: false

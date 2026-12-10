@@ -1,0 +1,23 @@
+name: 機能要望・改善提案 (Feature Request)
+description: 新機能の要望やドキュメント・仕様の改善を提案します
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご提案ありがとうございます。個人メンテナンスのためすべての要望に対応できるとは限りませんが、方向性の確認や検討の参考にさせていただきます。
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 提案内容・解決したい課題
+      description: どのような課題があり、どのような機能や仕様があると嬉しいか記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 補足・ユースケース（任意）
+      description: 想定している利用環境や代替案があれば記載してください。
+    validations:
+      required: false
