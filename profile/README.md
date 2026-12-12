@@ -9,7 +9,7 @@
 
 | 名前 | 概要 | ステータス |
 | --- | --- | --- |
-| [gsi-dem-ts](https://github.com/soratochi/gsi-dem-ts) | 国土地理院 PNG 標高タイル（DEM）デコーダ・標高プロファイル取得ライブラリ（TypeScript / ゼロ依存） | `v0.1.0`（初期開発中） |
+| [gsi-dem-ts](https://github.com/soratochi/gsi-dem-ts) | 国土地理院 PNG 標高タイル（DEM）デコーダ・標高プロファイル取得ライブラリ（TypeScript / ゼロ依存） | 初期開発中（v0.x） |
 
 ## メンテナンス方針
 
