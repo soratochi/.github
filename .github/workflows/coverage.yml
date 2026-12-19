@@ -1,0 +1,24 @@
+name: Public repository coverage
+on:
+  schedule:
+    - cron: "21 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: privacy-coverage
+  cancel-in-progress: false
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node automation/coverage.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

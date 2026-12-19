@@ -1,0 +1,18 @@
+{
+  ".github/workflows/privacy.yml": [
+    "c9b40d0b247a109e0c60c4fc09d8e0f7c44c13c3e8b3b3c2d86de7d38d3a7413",
+    "0e3145d3fb385650c7305f3110e68fd0880390a58bc2f9ffcb9ab790dba0d57c"
+  ],
+  ".github/privacy/guard.mjs": [
+    "a44aab1cdf5f404d7694d0969e82b8d93d1330accb111df14e9388fd44c26d5c"
+  ],
+  ".github/privacy/install.mjs": [
+    "7b04e32235229e953154c8a978324c62629d1b2eabb2ca88935254e4e640224b"
+  ],
+  ".github/privacy/README.md": [
+    "fa02d4bd3fc55e40426bdccec10d689cde263a17c45fa42bd80108f1e4f298bb"
+  ],
+  ".github/privacy/test.mjs": [
+    "f7166536af36b678cf7e8ee9495aeeff1cb75ab50dcc3a22be3a97262ad59794"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Public commit identity",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": {
+    "ref_name": {
+      "include": [
+        "~ALL"
+      ],
+      "exclude": []
+    }
+  },
+  "rules": [
+    {
+      "type": "commit_author_email_pattern",
+      "parameters": {
+        "operator": "regex",
+        "pattern": "^(367395496\\+soratochi-bot@users\\.noreply\\.github\\.com|49699333\\+dependabot\\[bot\\]@users\\.noreply\\.github\\.com|41898282\\+github-actions\\[bot\\]@users\\.noreply\\.github\\.com|noreply@github\\.com|(?:github|noreply|contact)@soratochi\\.com)$",
+        "negate": false
+      }
+    },
+    {
+      "type": "committer_email_pattern",
+      "parameters": {
+        "operator": "regex",
+        "pattern": "^(367395496\\+soratochi-bot@users\\.noreply\\.github\\.com|49699333\\+dependabot\\[bot\\]@users\\.noreply\\.github\\.com|41898282\\+github-actions\\[bot\\]@users\\.noreply\\.github\\.com|noreply@github\\.com|(?:github|noreply|contact)@soratochi\\.com)$",
+        "negate": false
+      }
+    }
+  ]
+}
